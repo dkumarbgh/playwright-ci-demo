@@ -1,0 +1,5 @@
+scenario,firstName,lastName,postalCode,expectedError
+happy path,Deepak,Basappa,560001,
+missing first name,,Basappa,560001,Error: First Name is required
+missing last name,Deepak,,560001,Error: Last Name is required
+missing postal code,Deepak,Basappa,,Error: Postal Code is required
